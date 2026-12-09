@@ -12,6 +12,7 @@ backups/
 *.wav
 *.mp3
 *.aep
+!ae_project/dadadada_deepseek_v9.aep
 * 日志/
 ae_project/build_log*.txt
 

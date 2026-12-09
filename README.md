@@ -1,12 +1,25 @@
 # 大大大大肥鱼（ダダダダ天使）2D 二创 MV 创作模板
 
-> **JSON 驱动 · 583 层 After Effects 2022 自动化工程 + 4 层 Live2D 级颈根绑定 + 中文玩梗大字版 + AI 协作 Skill**
+> **开箱即用的 After Effects 2022+ 原工程模板（`.aep`）· 583 层完整时间轴 + 4 层 Live2D 颈根绑定 + 中文玩梗大字版 + 自动化重建脚本**
 
 <p align="center">
-  <img src="showcase/cover_03_moyu_cn_1080p.png" alt="大大大大肥鱼 DeepSeek娘版 封面" width="760" />
+  <img src="showcase/cover_03_moyu_cn_1080p.png" alt="大大大大肥鱼 AE 创作模板" width="760" />
 </p>
 
-本仓库是 **《ダダダダ天使（大大大大肥鱼）· DeepSeek 娘 × AI 模型拟人团》**（`1920×1080 / 24fps / 5246 帧 / 03:39`）的完整开源二创制作模板。
+## 一键获取 AE 原工程模板（推荐）
+
+不想配 Python 环境、只想直接用 After Effects 打开改图换角色？
+
+1. 前往本仓库 **[Releases (`v1.0.0`)](https://github.com/youxin484/dadadada-feiyu-template/releases/latest)** 下载完整打包好的 **`dadadada-feiyu-ae-template-v9.zip`**（解压即用，内置 `ae_project/dadadada_deepseek_v9.aep` + 全部净底板/大字版/示例立绘）。
+2. 解压后用 **Adobe After Effects 2022 或更高版本** 直接打开 `ae_project/dadadada_deepseek_v9.aep`：
+   - 工程内的 `01_BG`、`02_LYR_BACK`、`04_MAIN`、`06_CHEER`、`08_BUBBLES`、`09_LYR_FRONT`、`ROOM_B1_WORLD`、`ROOM_B2_WORLD`、`PRAY_RIG_COMP` 等 583 层已全部排好时间轴与关键帧；
+   - 在 AE 项目面板中对任意素材右键 **「替换素材 → 文件」** 即可无痛换角；
+   - 仓库因版权与体积限制不含 `source/audio.wav` 与两个电视机 `.mov`，打开时若提示缺失这 3 个外部文件，右键替换为你的音频/电视画面即可。
+3. 如需批量改歌词文字版或通过脚本从头重建工程，请继续阅读下方 Python + JSX 自动化流程。
+
+---
+
+本仓库是 **《ダダダダ天使（大大大大肥鱼）· DeepSeek 娘 × AI 模型拟人团》**（`1920×1080 / 24fps / 5246 帧 / 03:39`）的完整开源 AE 二创制作模板。
 
 只要按本仓库的像素坐标契约替换你自己的角色立绘与中文歌词，即可通过 **Python + After Effects ExtendScript (JSX)** 一键重建完整的 583 层 AE 工程并渲染 1080p 帧锁成片——**全程不对成片做 AI 视频扩散**，保证动态大字 100% 锐利、BPM 卡点 0 帧漂移、角色五官全程零崩坏。
 
@@ -50,8 +63,9 @@ dadadada-feiyu-template/
 │   ├── render_v9.ps1                # AfterFX 建工程 -> aerender 渲染 -> ffmpeg 封装验收
 │   ├── make_phase9_verify.py        # 成片抽帧可见率 & 防回归核验
 │   └── common.py
-├── ae_project/                      # AE 2022+ 自动化构建脚本与完整 JSON 版面真源
-│   ├── build_dadadada_aep_v9.jsx    # 相对路径读取 layout_v9.json 自动搭工程
+├── ae_project/                      # AE 2022+ 原工程模板 (.aep)、JSX 构建脚本与 JSON 版面真源
+│   ├── dadadada_deepseek_v9.aep     # 583 层完整 AE 原工程文件（双击直开）
+│   ├── build_dadadada_aep_v9.jsx    # 相对路径读取 layout_v9.json 自动重建工程
 │   ├── layout_v9.json               # 583 层完整工程描述
 │   └── prep_codex_assets.py         # 角色立绘透明通道与统一锚点预处理脚本
 ├── plates/                          # 干净无人物背景底板、126张文字/气泡版、虹膜转场序列、TV遮罩
