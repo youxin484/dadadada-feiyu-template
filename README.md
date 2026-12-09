@@ -8,7 +8,7 @@
 
 ## 一键获取 AE 原工程模板（推荐）
 
-- **B 站无人物占位模板预览**：[BV1GrCvz5Ecm（583 层 AE 原工程模板演示）](https://www.bilibili.com/video/BV1GrCvz5Ecm)
+- **B 站 2P 合集（P1 流程拆解 + P2 纯模板预览）**：[BV1x9CvzKEcV](https://www.bilibili.com/video/BV1x9CvzKEcV)
 - **GitHub Releases 一键包**：[v1.0.0 (`dadadada-feiyu-ae-template-v9.zip`)](https://github.com/youxin484/dadadada-feiyu-template/releases/latest)
 
 不想配 Python 环境、只想直接用 After Effects 打开改图换角色？
