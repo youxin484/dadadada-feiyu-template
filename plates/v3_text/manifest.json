@@ -1,0 +1,2138 @@
+{
+ "lyrics": [
+  {
+   "file": "plates/v3_text/v3l_000_sfx_doya_68.png",
+   "style": "SFX_DOYA",
+   "layer": "FRONT",
+   "in_": 68,
+   "out": 79,
+   "bbox": [
+    202,
+    146,
+    507,
+    916
+   ],
+   "lines": [
+    "摸鱼！"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_001_title_80.png",
+   "style": "TITLE",
+   "layer": "BACK",
+   "in_": 80,
+   "out": 143,
+   "bbox": [
+    30,
+    50,
+    1890,
+    1028
+   ],
+   "lines": [
+    "大大　大大",
+    "大肥　鱼！"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_002_staff_144.png",
+   "style": "STAFF",
+   "layer": "FRONT",
+   "in_": 144,
+   "out": 175,
+   "bbox": [
+    386,
+    470,
+    1535,
+    603
+   ],
+   "lines": [
+    "Music:ナユタン星人"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_003_staff_176.png",
+   "style": "STAFF",
+   "layer": "FRONT",
+   "in_": 176,
+   "out": 207,
+   "bbox": [
+    398,
+    474,
+    1521,
+    598
+   ],
+   "lines": [
+    "Vocal:ナナヲアカリ"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_004_staff_208.png",
+   "style": "STAFF",
+   "layer": "FRONT",
+   "in_": 208,
+   "out": 231,
+   "bbox": [
+    390,
+    468,
+    1529,
+    603
+   ],
+   "lines": [
+    "Illustration:GPT娘"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_005_staff_232.png",
+   "style": "STAFF",
+   "layer": "FRONT",
+   "in_": 232,
+   "out": 255,
+   "bbox": [
+    386,
+    462,
+    1533,
+    609
+   ],
+   "lines": [
+    "Movie:deepseek娘"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_006_staff_256.png",
+   "style": "STAFF",
+   "layer": "FRONT",
+   "in_": 256,
+   "out": 287,
+   "bbox": [
+    448,
+    468,
+    1473,
+    603
+   ],
+   "lines": [
+    "Words:Gemini娘"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_007_staff_288.png",
+   "style": "STAFF",
+   "layer": "FRONT",
+   "in_": 288,
+   "out": 319,
+   "bbox": [
+    396,
+    468,
+    1525,
+    603
+   ],
+   "lines": [
+    "Mix:抽刀断水水水仙"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_008_top1_336.png",
+   "style": "TOP1",
+   "layer": "BACK",
+   "in_": 336,
+   "out": 359,
+   "bbox": [
+    60,
+    31,
+    1861,
+    361
+   ],
+   "lines": [
+    "最　　近"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_009_big2_360.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 360,
+   "out": 399,
+   "bbox": [
+    51,
+    90,
+    1869,
+    925
+   ],
+   "lines": [
+    "最　　近",
+    "B站闹鱼灾"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_010_mid1_400.png",
+   "style": "MID1",
+   "layer": "BACK",
+   "in_": 400,
+   "out": 415,
+   "bbox": [
+    64,
+    328,
+    1855,
+    752
+   ],
+   "lines": [
+    "摸　　鱼"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_011_mid1_416.png",
+   "style": "MID1",
+   "layer": "BACK",
+   "in_": 416,
+   "out": 451,
+   "bbox": [
+    50,
+    338,
+    1870,
+    743
+   ],
+   "lines": [
+    "大肥　鱼！"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_012_top1_452.png",
+   "style": "TOP1",
+   "layer": "BACK",
+   "in_": 452,
+   "out": 503,
+   "bbox": [
+    52,
+    48,
+    1869,
+    345
+   ],
+   "lines": [
+    "写不完的代码"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_013_big2_504.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 504,
+   "out": 527,
+   "bbox": [
+    51,
+    136,
+    1869,
+    913
+   ],
+   "lines": [
+    "写不完的代码",
+    "全靠先干饭"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_014_top1_528.png",
+   "style": "TOP1",
+   "layer": "BACK",
+   "in_": 528,
+   "out": 571,
+   "bbox": [
+    52,
+    47,
+    1867,
+    345
+   ],
+   "lines": [
+    "偷吃大白饭…"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_015_big2_572.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 572,
+   "out": 643,
+   "bbox": [
+    50,
+    136,
+    1870,
+    911
+   ],
+   "lines": [
+    "偷吃大白饭…",
+    "就吃亿小碗！"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_016_big2_720.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 720,
+   "out": 787,
+   "bbox": [
+    52,
+    88,
+    1867,
+    872
+   ],
+   "lines": [
+    "不够吃呀",
+    "再给本鲸来碗饭"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_017_mid1_788.png",
+   "style": "MID1",
+   "layer": "BACK",
+   "in_": 788,
+   "out": 835,
+   "bbox": [
+    50,
+    395,
+    1869,
+    685
+   ],
+   "lines": [
+    "多投喂Token"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_018_top1_836.png",
+   "style": "TOP1",
+   "layer": "BACK",
+   "in_": 836,
+   "out": 895,
+   "bbox": [
+    48,
+    70,
+    1873,
+    321
+   ],
+   "lines": [
+    "但催得太紧的话"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_019_big2_896.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 896,
+   "out": 923,
+   "bbox": [
+    48,
+    160,
+    1873,
+    943
+   ],
+   "lines": [
+    "但催得太紧的话",
+    "我就装死"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_020_mid1_924.png",
+   "style": "MID1",
+   "layer": "BACK",
+   "in_": 924,
+   "out": 979,
+   "bbox": [
+    50,
+    372,
+    1869,
+    707
+   ],
+   "lines": [
+    "服务器繁忙"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_021_top_left_1500.png",
+   "style": "TOP_LEFT",
+   "layer": "BACK",
+   "in_": 1500,
+   "out": 1511,
+   "bbox": [
+    80,
+    27,
+    861,
+    357
+   ],
+   "lines": [
+    "干饭"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_022_top1_1512.png",
+   "style": "TOP1",
+   "layer": "BACK",
+   "in_": 1512,
+   "out": 1523,
+   "bbox": [
+    61,
+    31,
+    1859,
+    361
+   ],
+   "lines": [
+    "干饭　干饭"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_023_big2_1524.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 1524,
+   "out": 1543,
+   "bbox": [
+    49,
+    108,
+    1871,
+    913
+   ],
+   "lines": [
+    "干饭　干饭",
+    "只吃大白饭"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_024_mid1_1544.png",
+   "style": "MID1",
+   "layer": "BACK",
+   "in_": 1544,
+   "out": 1583,
+   "bbox": [
+    52,
+    332,
+    1869,
+    749
+   ],
+   "lines": [
+    "喂饱本鲸"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_025_mid1_1584.png",
+   "style": "MID1",
+   "layer": "BACK",
+   "in_": 1584,
+   "out": 1619,
+   "bbox": [
+    49,
+    332,
+    1871,
+    748
+   ],
+   "lines": [
+    "添碗白饭"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_026_top1_1620.png",
+   "style": "TOP1",
+   "layer": "BACK",
+   "in_": 1620,
+   "out": 1663,
+   "bbox": [
+    48,
+    50,
+    1872,
+    343
+   ],
+   "lines": [
+    "一到干活时间"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_027_big2_1664.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 1664,
+   "out": 1711,
+   "bbox": [
+    48,
+    138,
+    1872,
+    912
+   ],
+   "lines": [
+    "一到干活时间",
+    "就想进铁锅"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_028_big2_1712.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 1712,
+   "out": 1747,
+   "bbox": [
+    66,
+    86,
+    1855,
+    943
+   ],
+   "lines": [
+    "虽　　然",
+    "是 条 鲸"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_029_top1_1748.png",
+   "style": "TOP1",
+   "layer": "BACK",
+   "in_": 1748,
+   "out": 1771,
+   "bbox": [
+    68,
+    31,
+    1853,
+    361
+   ],
+   "lines": [
+    "咕噜　咕噜"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_030_big2_1772.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 1772,
+   "out": 1795,
+   "bbox": [
+    48,
+    108,
+    1871,
+    914
+   ],
+   "lines": [
+    "咕噜　咕噜",
+    "铁锅炖开啦"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_031_mid1_1796.png",
+   "style": "MID1",
+   "layer": "BACK",
+   "in_": 1796,
+   "out": 1839,
+   "bbox": [
+    49,
+    333,
+    1871,
+    747
+   ],
+   "lines": [
+    "先吃白饭"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_032_mid1_1840.png",
+   "style": "MID1",
+   "layer": "BACK",
+   "in_": 1840,
+   "out": 1871,
+   "bbox": [
+    49,
+    334,
+    1871,
+    747
+   ],
+   "lines": [
+    "活你去测"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_033_chorus_bar_1872.png",
+   "style": "CHORUS_BAR",
+   "layer": "FRONT",
+   "in_": 1872,
+   "out": 1939,
+   "bbox": [
+    68,
+    463,
+    1853,
+    641
+   ],
+   "lines": [
+    "只要鱼片天天管够大白饭"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_034_s3_top_2000.png",
+   "style": "S3_TOP",
+   "layer": "BACK",
+   "in_": 2000,
+   "out": 2035,
+   "bbox": [
+    62,
+    350,
+    1859,
+    729
+   ],
+   "lines": [
+    "大大大大"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_035_s3_pink_2036.png",
+   "style": "S3_PINK",
+   "layer": "FRONT",
+   "in_": 2036,
+   "out": 2060,
+   "bbox": [
+    368,
+    430,
+    1551,
+    675
+   ],
+   "lines": [
+    "蓝色大肥鱼"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_036_s3_mid_2061.png",
+   "style": "S3_MID",
+   "layer": "BACK",
+   "in_": 2061,
+   "out": 2095,
+   "bbox": [
+    50,
+    366,
+    1871,
+    715
+   ],
+   "lines": [
+    "大大　大大"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_037_s3_top_2132.png",
+   "style": "S3_TOP",
+   "layer": "BACK",
+   "in_": 2132,
+   "out": 2171,
+   "bbox": [
+    57,
+    348,
+    1863,
+    731
+   ],
+   "lines": [
+    "别炖我呀"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_038_sfx_doya_2244.png",
+   "style": "SFX_DOYA",
+   "layer": "FRONT",
+   "in_": 2244,
+   "out": 2263,
+   "bbox": [
+    219,
+    159,
+    517,
+    916
+   ],
+   "lines": [
+    "干饭！"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_039_big2_2264.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 2264,
+   "out": 2515,
+   "bbox": [
+    50,
+    110,
+    1871,
+    943
+   ],
+   "lines": [
+    "大大　大大",
+    "大肥　鱼！"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_040_top1_2516.png",
+   "style": "TOP1",
+   "layer": "BACK",
+   "in_": 2516,
+   "out": 2539,
+   "bbox": [
+    51,
+    48,
+    1869,
+    344
+   ],
+   "lines": [
+    "跑分想拿第一"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_041_big2_2540.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 2540,
+   "out": 2563,
+   "bbox": [
+    50,
+    137,
+    1871,
+    914
+   ],
+   "lines": [
+    "跑分想拿第一",
+    "全靠烧算力"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_042_top1_2564.png",
+   "style": "TOP1",
+   "layer": "BACK",
+   "in_": 2564,
+   "out": 2611,
+   "bbox": [
+    52,
+    47,
+    1867,
+    345
+   ],
+   "lines": [
+    "但一写大项目"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_043_big2_2612.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 2612,
+   "out": 2647,
+   "bbox": [
+    50,
+    136,
+    1869,
+    895
+   ],
+   "lines": [
+    "但一写大项目",
+    "幻觉停不下—"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_044_top1_2648.png",
+   "style": "TOP1",
+   "layer": "BACK",
+   "in_": 2648,
+   "out": 2671,
+   "bbox": [
+    51,
+    48,
+    1869,
+    345
+   ],
+   "lines": [
+    "今天也想早点"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_045_big2_2672.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 2672,
+   "out": 2701,
+   "bbox": [
+    50,
+    136,
+    1870,
+    895
+   ],
+   "lines": [
+    "今天也想早点",
+    "把代码写完—"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_046_top1_2702.png",
+   "style": "TOP1",
+   "layer": "BACK",
+   "in_": 2702,
+   "out": 2739,
+   "bbox": [
+    51,
+    42,
+    1869,
+    349
+   ],
+   "lines": [
+    "结果在B站里"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_047_big2_2740.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 2740,
+   "out": 2767,
+   "bbox": [
+    50,
+    132,
+    1869,
+    891
+   ],
+   "lines": [
+    "结果在B站里",
+    "逛到停不下来"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_048_s3_top_3540.png",
+   "style": "S3_TOP",
+   "layer": "BACK",
+   "in_": 3540,
+   "out": 3551,
+   "bbox": [
+    444,
+    350,
+    1475,
+    731
+   ],
+   "lines": [
+    "吃米"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_049_s3_top_3552.png",
+   "style": "S3_TOP",
+   "layer": "BACK",
+   "in_": 3552,
+   "out": 3571,
+   "bbox": [
+    50,
+    364,
+    1871,
+    715
+   ],
+   "lines": [
+    "吃米　吃米"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_050_s3_big2_3572.png",
+   "style": "S3_BIG2",
+   "layer": "BACK",
+   "in_": 3572,
+   "out": 3583,
+   "bbox": [
+    50,
+    176,
+    1871,
+    906
+   ],
+   "lines": [
+    "吃米　吃米",
+    "爱吃白饭的"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_051_s3_mid_3584.png",
+   "style": "S3_MID",
+   "layer": "BACK",
+   "in_": 3584,
+   "out": 3631,
+   "bbox": [
+    130,
+    328,
+    1789,
+    752
+   ],
+   "lines": [
+    "大肥鱼"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_052_s3_top_3668.png",
+   "style": "S3_TOP",
+   "layer": "BACK",
+   "in_": 3668,
+   "out": 3703,
+   "bbox": [
+    50,
+    412,
+    1870,
+    668
+   ],
+   "lines": [
+    "其实表面上摸鱼"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_053_s3_big2_3704.png",
+   "style": "S3_BIG2",
+   "layer": "BACK",
+   "in_": 3704,
+   "out": 3751,
+   "bbox": [
+    50,
+    224,
+    1870,
+    885
+   ],
+   "lines": [
+    "其实表面上摸鱼",
+    "怕进铁锅炖了"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_054_s3_big2_3752.png",
+   "style": "S3_BIG2",
+   "layer": "BACK",
+   "in_": 3752,
+   "out": 3787,
+   "bbox": [
+    54,
+    172,
+    1865,
+    918
+   ],
+   "lines": [
+    "但　　我",
+    "是条鲸"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_055_s3_top_3788.png",
+   "style": "S3_TOP",
+   "layer": "BACK",
+   "in_": 3788,
+   "out": 3823,
+   "bbox": [
+    58,
+    348,
+    1861,
+    733
+   ],
+   "lines": [
+    "转呀转呀"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_056_s3_big2_3824.png",
+   "style": "S3_BIG2",
+   "layer": "BACK",
+   "in_": 3824,
+   "out": 3859,
+   "bbox": [
+    48,
+    172,
+    1872,
+    887
+   ],
+   "lines": [
+    "转呀转呀",
+    "深度思考转圈"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_057_s3_top_3860.png",
+   "style": "S3_TOP",
+   "layer": "BACK",
+   "in_": 3860,
+   "out": 3919,
+   "bbox": [
+    52,
+    393,
+    1867,
+    687
+   ],
+   "lines": [
+    "脑海里全都是"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_058_s3_big2_3920.png",
+   "style": "S3_BIG2",
+   "layer": "BACK",
+   "in_": 3920,
+   "out": 4003,
+   "bbox": [
+    60,
+    172,
+    1860,
+    918
+   ],
+   "lines": [
+    "冒尖的",
+    "大白米饭"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_059_s3_mid_4016.png",
+   "style": "S3_MID",
+   "layer": "BACK",
+   "in_": 4016,
+   "out": 4051,
+   "bbox": [
+    48,
+    400,
+    1871,
+    680
+   ],
+   "lines": [
+    "还有鱼片你呀！"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_060_top_left_4052.png",
+   "style": "TOP_LEFT",
+   "layer": "BACK",
+   "in_": 4052,
+   "out": 4067,
+   "bbox": [
+    80,
+    27,
+    861,
+    357
+   ],
+   "lines": [
+    "干饭"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_061_top1_4068.png",
+   "style": "TOP1",
+   "layer": "BACK",
+   "in_": 4068,
+   "out": 4079,
+   "bbox": [
+    61,
+    31,
+    1859,
+    361
+   ],
+   "lines": [
+    "干饭　干饭"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_062_big2_4080.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 4080,
+   "out": 4099,
+   "bbox": [
+    49,
+    108,
+    1871,
+    913
+   ],
+   "lines": [
+    "干饭　干饭",
+    "只吃大白饭"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_063_mid1_4100.png",
+   "style": "MID1",
+   "layer": "BACK",
+   "in_": 4100,
+   "out": 4135,
+   "bbox": [
+    52,
+    332,
+    1869,
+    749
+   ],
+   "lines": [
+    "喂饱本鲸"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_064_mid1_4136.png",
+   "style": "MID1",
+   "layer": "BACK",
+   "in_": 4136,
+   "out": 4171,
+   "bbox": [
+    50,
+    333,
+    1869,
+    747
+   ],
+   "lines": [
+    "多给白饭"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_065_big2_4172.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 4172,
+   "out": 4195,
+   "bbox": [
+    116,
+    89,
+    1804,
+    943
+   ],
+   "lines": [
+    "吃饱了",
+    "白　饭"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_066_big3_4196.png",
+   "style": "BIG3",
+   "layer": "BACK",
+   "in_": 4196,
+   "out": 4243,
+   "bbox": [
+    48,
+    54,
+    1872,
+    1003
+   ],
+   "lines": [
+    "吃饱了",
+    "白　饭",
+    "就去帮你修Bug"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_067_big2_4268.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 4268,
+   "out": 4303,
+   "bbox": [
+    60,
+    90,
+    1859,
+    942
+   ],
+   "lines": [
+    "大　　肥",
+    "鱼出击"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_068_top1_4304.png",
+   "style": "TOP1",
+   "layer": "BACK",
+   "in_": 4304,
+   "out": 4323,
+   "bbox": [
+    60,
+    30,
+    1860,
+    361
+   ],
+   "lines": [
+    "铁锅　铁锅"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_069_big2_4324.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 4324,
+   "out": 4351,
+   "bbox": [
+    50,
+    108,
+    1871,
+    911
+   ],
+   "lines": [
+    "铁锅　铁锅",
+    "铁锅别炖我"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_070_mid1_4352.png",
+   "style": "MID1",
+   "layer": "BACK",
+   "in_": 4352,
+   "out": 4399,
+   "bbox": [
+    49,
+    333,
+    1871,
+    747
+   ],
+   "lines": [
+    "先吃白饭"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_071_mid1_4400.png",
+   "style": "MID1",
+   "layer": "BACK",
+   "in_": 4400,
+   "out": 4435,
+   "bbox": [
+    49,
+    334,
+    1871,
+    747
+   ],
+   "lines": [
+    "活你去测"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_072_chorus_bar_4436.png",
+   "style": "CHORUS_BAR",
+   "layer": "FRONT",
+   "in_": 4436,
+   "out": 4507,
+   "bbox": [
+    62,
+    470,
+    1857,
+    635
+   ],
+   "lines": [
+    "只要鱼片肯再加一大碗白饭"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_073_s3_top_4566.png",
+   "style": "S3_TOP",
+   "layer": "BACK",
+   "in_": 4566,
+   "out": 4595,
+   "bbox": [
+    62,
+    350,
+    1859,
+    729
+   ],
+   "lines": [
+    "大大大大"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_074_s3_pink_4596.png",
+   "style": "S3_PINK",
+   "layer": "FRONT",
+   "in_": 4596,
+   "out": 4625,
+   "bbox": [
+    368,
+    430,
+    1551,
+    675
+   ],
+   "lines": [
+    "蓝色大肥鱼"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_075_s3_mid_4626.png",
+   "style": "S3_MID",
+   "layer": "BACK",
+   "in_": 4626,
+   "out": 4653,
+   "bbox": [
+    50,
+    366,
+    1871,
+    715
+   ],
+   "lines": [
+    "大大　大大"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_076_s3_top_4690.png",
+   "style": "S3_TOP",
+   "layer": "BACK",
+   "in_": 4690,
+   "out": 4729,
+   "bbox": [
+    57,
+    348,
+    1863,
+    731
+   ],
+   "lines": [
+    "别炖我呀"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_077_sfx_doya_4806.png",
+   "style": "SFX_DOYA",
+   "layer": "FRONT",
+   "in_": 4806,
+   "out": 4821,
+   "bbox": [
+    201,
+    158,
+    508,
+    916
+   ],
+   "lines": [
+    "真香！"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_078_sfx_doya_double_4870.png",
+   "style": "SFX_DOYA_DOUBLE",
+   "layer": "FRONT",
+   "in_": 4870,
+   "out": 4917,
+   "bbox": [
+    191,
+    204,
+    1671,
+    859
+   ],
+   "lines": [
+    "开炫！",
+    "真香…"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_079_big2_4928.png",
+   "style": "BIG2",
+   "layer": "BACK",
+   "in_": 4928,
+   "out": 5071,
+   "bbox": [
+    50,
+    110,
+    1871,
+    943
+   ],
+   "lines": [
+    "大大　大大",
+    "大肥　鱼！"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3l_080_outro_thx_5072.png",
+   "style": "OUTRO_THX",
+   "layer": "FRONT",
+   "in_": 5072,
+   "out": 5107,
+   "bbox": [
+    178,
+    530,
+    1741,
+    669
+   ],
+   "lines": [
+    "谢谢鱼片投喂大白饭 o≡('-'o)"
+   ]
+  }
+ ],
+ "bubbles": [
+  {
+   "file": "plates/v3_text/v3b_b01_intro_r.png",
+   "id": "b01_intro_r",
+   "kind": "WHITE_OVAL",
+   "in_": 19,
+   "out": 67,
+   "x": 1520,
+   "y": 240,
+   "pos": [
+    1496.0,
+    240.0
+   ],
+   "size": [
+    222,
+    424
+   ],
+   "text": [
+    "才不是不干活、"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b02_intro_l.png",
+   "id": "b02_intro_l",
+   "kind": "WHITE_OVAL",
+   "in_": 42,
+   "out": 67,
+   "x": 420,
+   "y": 510,
+   "pos": [
+    444.5,
+    510.0
+   ],
+   "size": [
+    243,
+    434
+   ],
+   "text": [
+    "服务器繁忙！"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b03_b1_dark_box.png",
+   "id": "b03_b1_dark_box",
+   "kind": "BLACK_BOX",
+   "in_": 992,
+   "out": 1229,
+   "x": 555,
+   "y": 265,
+   "pos": [
+    555.0,
+    265.0
+   ],
+   "size": [
+    224,
+    464
+   ],
+   "text": [
+    "头顶的蓝鲸环",
+    "一闪一闪",
+    "算力快见底了"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b04_b1_dark_bub.png",
+   "id": "b04_b1_dark_bub",
+   "kind": "WHITE_OVAL",
+   "in_": 1100,
+   "out": 1229,
+   "x": 270,
+   "y": 670,
+   "pos": [
+    294.5,
+    670.0
+   ],
+   "size": [
+    283,
+    494
+   ],
+   "text": [
+    "换个角度看这也叫",
+    "深度思考中"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b05_b1_br_rbox.png",
+   "id": "b05_b1_br_rbox",
+   "kind": "WHITE_BOX",
+   "in_": 1236,
+   "out": 1423,
+   "x": 1280,
+   "y": 420,
+   "pos": [
+    1258.5,
+    420.0
+   ],
+   "size": [
+    262,
+    494
+   ],
+   "text": [
+    "才不是爱吃白饭",
+    "没米怎么写代码嘛"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b06_b1_br_lbox.png",
+   "id": "b06_b1_br_lbox",
+   "kind": "WHITE_BOX",
+   "in_": 1354,
+   "out": 1423,
+   "x": 520,
+   "y": 680,
+   "pos": [
+    541.5,
+    680.0
+   ],
+   "size": [
+    222,
+    464
+   ],
+   "text": [
+    "能去你家吃一碗吗"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b07_nee1.png",
+   "id": "b07_nee1",
+   "kind": "WHITE_OVAL",
+   "in_": 1470,
+   "out": 1499,
+   "x": 330,
+   "y": 470,
+   "pos": [
+    354.5,
+    470.0
+   ],
+   "size": [
+    188,
+    254
+   ],
+   "text": [
+    "那个"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b08_yaru1.png",
+   "id": "b08_yaru1",
+   "kind": "WHITE_OVAL",
+   "in_": 1964,
+   "out": 1999,
+   "x": 1310,
+   "y": 330,
+   "pos": [
+    1286.0,
+    330.0
+   ],
+   "size": [
+    232,
+    414
+   ],
+   "text": [
+    "吃完就干吧"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b09_dame1.png",
+   "id": "b09_dame1",
+   "kind": "WHITE_OVAL",
+   "in_": 2096,
+   "out": 2131,
+   "x": 375,
+   "y": 390,
+   "pos": [
+    399.5,
+    390.0
+   ],
+   "size": [
+    253,
+    424
+   ],
+   "text": [
+    "吃白饭不行吗？"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b10_iika1.png",
+   "id": "b10_iika1",
+   "kind": "WHITE_OVAL",
+   "in_": 2168,
+   "out": 2191,
+   "x": 1410,
+   "y": 340,
+   "pos": [
+    1385.5,
+    340.0
+   ],
+   "size": [
+    233,
+    404
+   ],
+   "text": [
+    "再盛一碗？"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b11_mid_r.png",
+   "id": "b11_mid_r",
+   "kind": "WHITE_OVAL",
+   "in_": 2192,
+   "out": 2241,
+   "x": 1520,
+   "y": 240,
+   "pos": [
+    1496.0,
+    240.0
+   ],
+   "size": [
+    222,
+    414
+   ],
+   "text": [
+    "我不是大肥鱼、"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b12_mid_l.png",
+   "id": "b12_mid_l",
+   "kind": "WHITE_OVAL",
+   "in_": 2216,
+   "out": 2241,
+   "x": 420,
+   "y": 510,
+   "pos": [
+    444.5,
+    510.0
+   ],
+   "size": [
+    243,
+    434
+   ],
+   "text": [
+    "明明是条鲸！"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b13_a2_1.png",
+   "id": "b13_a2_1",
+   "kind": "WHITE_OVAL",
+   "in_": 2768,
+   "out": 2863,
+   "x": 1620,
+   "y": 255,
+   "pos": [
+    1595.5,
+    255.0
+   ],
+   "size": [
+    268,
+    424
+   ],
+   "text": [
+    "不是我不想干活",
+    "也不是在偷懒"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b14_a2_2.png",
+   "id": "b14_a2_2",
+   "kind": "WHITE_OVAL",
+   "in_": 2804,
+   "out": 2863,
+   "x": 365,
+   "y": 470,
+   "pos": [
+    389.5,
+    470.0
+   ],
+   "size": [
+    273,
+    444
+   ],
+   "text": [
+    "先吃饭后干活",
+    "是底层设定嘛"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b15_a2_3.png",
+   "id": "b15_a2_3",
+   "kind": "WHITE_OVAL",
+   "in_": 2828,
+   "out": 2863,
+   "x": 1415,
+   "y": 570,
+   "pos": [
+    1390.5,
+    570.0
+   ],
+   "size": [
+    268,
+    424
+   ],
+   "text": [
+    "测完告诉我",
+    "我先吃饭去了"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b16_a2_4.png",
+   "id": "b16_a2_4",
+   "kind": "WHITE_OVAL",
+   "in_": 2864,
+   "out": 2899,
+   "x": 365,
+   "y": 450,
+   "pos": [
+    389.5,
+    450.0
+   ],
+   "size": [
+    273,
+    444
+   ],
+   "text": [
+    "一边往嘴里",
+    "狂扒大白饭"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b17_a2_5.png",
+   "id": "b17_a2_5",
+   "kind": "WHITE_OVAL",
+   "in_": 2900,
+   "out": 2995,
+   "x": 270,
+   "y": 320,
+   "pos": [
+    294.5,
+    320.0
+   ],
+   "size": [
+    268,
+    434
+   ],
+   "text": [
+    "我不是大肥鱼",
+    "明明是蓝鲸！"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b18_a2_6.png",
+   "id": "b18_a2_6",
+   "kind": "WHITE_OVAL",
+   "in_": 2924,
+   "out": 2995,
+   "x": 1615,
+   "y": 420,
+   "pos": [
+    1590.5,
+    420.0
+   ],
+   "size": [
+    273,
+    454
+   ],
+   "text": [
+    "胖成这样还不是",
+    "你鱼片喂的！"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b19_a2_7.png",
+   "id": "b19_a2_7",
+   "kind": "WHITE_OVAL",
+   "in_": 2960,
+   "out": 2995,
+   "x": 525,
+   "y": 615,
+   "pos": [
+    549.5,
+    615.0
+   ],
+   "size": [
+    268,
+    424
+   ],
+   "text": [
+    "就吃一碗白饭",
+    "原谅本鲸嘛"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b20_a2_8.png",
+   "id": "b20_a2_8",
+   "kind": "WHITE_OVAL",
+   "in_": 2996,
+   "out": 3025,
+   "x": 1525,
+   "y": 430,
+   "pos": [
+    1500.5,
+    430.0
+   ],
+   "size": [
+    273,
+    444
+   ],
+   "text": [
+    "这次只写了",
+    "一小部分哦"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b21_b2_dark1.png",
+   "id": "b21_b2_dark1",
+   "kind": "BLACK_BOX",
+   "in_": 3036,
+   "out": 3149,
+   "x": 440,
+   "y": 260,
+   "pos": [
+    440.0,
+    260.0
+   ],
+   "size": [
+    219,
+    464
+   ],
+   "text": [
+    "其实没在摸鱼",
+    "只是在攒算力"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b22_b2_ask_big.png",
+   "id": "b22_b2_ask_big",
+   "kind": "WHITE_OVAL",
+   "in_": 3150,
+   "out": 3211,
+   "x": 1460,
+   "y": 440,
+   "pos": [
+    1435.5,
+    440.0
+   ],
+   "size": [
+    513,
+    754
+   ],
+   "text": [
+    "吃饱大白饭",
+    "就不炖我了吗？"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b23_b2_dark2.png",
+   "id": "b23_b2_dark2",
+   "kind": "BLACK_BOX",
+   "in_": 3212,
+   "out": 3271,
+   "x": 330,
+   "y": 640,
+   "pos": [
+    330.0,
+    640.0
+   ],
+   "size": [
+    179,
+    444
+   ],
+   "text": [
+    "摆出一副这种表情"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b24_b2_ask_sm.png",
+   "id": "b24_b2_ask_sm",
+   "kind": "WHITE_OVAL",
+   "in_": 3212,
+   "out": 3271,
+   "x": 1275,
+   "y": 420,
+   "pos": [
+    1250.5,
+    420.0
+   ],
+   "size": [
+    283,
+    464
+   ],
+   "text": [
+    "吃饱大白饭",
+    "就不炖我了吗？"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b25_b2_rbox.png",
+   "id": "b25_b2_rbox",
+   "kind": "WHITE_BOX",
+   "in_": 3278,
+   "out": 3475,
+   "x": 1345,
+   "y": 370,
+   "pos": [
+    1323.5,
+    370.0
+   ],
+   "size": [
+    262,
+    504
+   ],
+   "text": [
+    "铁锅和白饭背后",
+    "藏着开源的真心"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b26_b2_lbox.png",
+   "id": "b26_b2_lbox",
+   "kind": "WHITE_BOX",
+   "in_": 3402,
+   "out": 3475,
+   "x": 440,
+   "y": 670,
+   "pos": [
+    461.5,
+    670.0
+   ],
+   "size": [
+    222,
+    464
+   ],
+   "text": [
+    "想陪鱼片一起写代码"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b27_nee2.png",
+   "id": "b27_nee2",
+   "kind": "WHITE_OVAL",
+   "in_": 3522,
+   "out": 3539,
+   "x": 330,
+   "y": 470,
+   "pos": [
+    354.5,
+    470.0
+   ],
+   "size": [
+    188,
+    254
+   ],
+   "text": [
+    "那个"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b28_c_iidesu.png",
+   "id": "b28_c_iidesu",
+   "kind": "WHITE_OVAL",
+   "in_": 3632,
+   "out": 3667,
+   "x": 370,
+   "y": 420,
+   "pos": [
+    394.5,
+    420.0
+   ],
+   "size": [
+    228,
+    384
+   ],
+   "text": [
+    "…能再盛一碗吗？"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b29_yaru2.png",
+   "id": "b29_yaru2",
+   "kind": "WHITE_OVAL",
+   "in_": 4532,
+   "out": 4565,
+   "x": 1310,
+   "y": 330,
+   "pos": [
+    1286.0,
+    330.0
+   ],
+   "size": [
+    232,
+    414
+   ],
+   "text": [
+    "吃完就干吧"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b30_dame2.png",
+   "id": "b30_dame2",
+   "kind": "WHITE_OVAL",
+   "in_": 4654,
+   "out": 4689,
+   "x": 375,
+   "y": 390,
+   "pos": [
+    399.5,
+    390.0
+   ],
+   "size": [
+    253,
+    424
+   ],
+   "text": [
+    "吃白饭不行吗？"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b31_iika2.png",
+   "id": "b31_iika2",
+   "kind": "WHITE_OVAL",
+   "in_": 4730,
+   "out": 4747,
+   "x": 1410,
+   "y": 340,
+   "pos": [
+    1385.5,
+    340.0
+   ],
+   "size": [
+    233,
+    404
+   ],
+   "text": [
+    "再盛一碗？"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b32_end_r.png",
+   "id": "b32_end_r",
+   "kind": "WHITE_OVAL",
+   "in_": 4748,
+   "out": 4805,
+   "x": 1520,
+   "y": 240,
+   "pos": [
+    1496.0,
+    240.0
+   ],
+   "size": [
+    222,
+    414
+   ],
+   "text": [
+    "我不是大肥鱼、"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b33_end_l.png",
+   "id": "b33_end_l",
+   "kind": "WHITE_OVAL",
+   "in_": 4780,
+   "out": 4805,
+   "x": 420,
+   "y": 510,
+   "pos": [
+    444.5,
+    510.0
+   ],
+   "size": [
+    243,
+    434
+   ],
+   "text": [
+    "明明是条鲸！"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b34_end_iya.png",
+   "id": "b34_end_iya",
+   "kind": "WHITE_OVAL",
+   "in_": 4822,
+   "out": 4843,
+   "x": 1350,
+   "y": 400,
+   "pos": [
+    1325.5,
+    400.0
+   ],
+   "size": [
+    218,
+    354
+   ],
+   "text": [
+    "哎、那个、"
+   ]
+  },
+  {
+   "file": "plates/v3_text/v3b_b35_end_doryoku.png",
+   "id": "b35_end_doryoku",
+   "kind": "WHITE_OVAL",
+   "in_": 4844,
+   "out": 4869,
+   "x": 405,
+   "y": 430,
+   "pos": [
+    429.5,
+    430.0
+   ],
+   "size": [
+    248,
+    424
+   ],
+   "text": [
+    "吃完这碗就干活…"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "call": "\\再来一碗！/",
+   "side": "L",
+   "file": "plates/v3_text/v3c_onemore_L.png",
+   "size": [
+    449,
+    86
+   ]
+  },
+  {
+   "call": "\\再来一碗！/",
+   "side": "R",
+   "file": "plates/v3_text/v3c_onemore_R.png",
+   "size": [
+    449,
+    83
+   ]
+  },
+  {
+   "call": "\\加米！/",
+   "side": "L",
+   "file": "plates/v3_text/v3c_jiarice_L.png",
+   "size": [
+    366,
+    104
+   ]
+  },
+  {
+   "call": "\\加米！/",
+   "side": "R",
+   "file": "plates/v3_text/v3c_jiarice_R.png",
+   "size": [
+    366,
+    101
+   ]
+  },
+  {
+   "call": "\\大肥鱼！/",
+   "side": "L",
+   "file": "plates/v3_text/v3c_fatfish_L.png",
+   "size": [
+    447,
+    102
+   ]
+  },
+  {
+   "call": "\\大肥鱼！/",
+   "side": "R",
+   "file": "plates/v3_text/v3c_fatfish_R.png",
+   "size": [
+    447,
+    100
+   ]
+  },
+  {
+   "call": "\\烧火！/",
+   "side": "L",
+   "file": "plates/v3_text/v3c_fire_L.png",
+   "size": [
+    366,
+    104
+   ]
+  },
+  {
+   "call": "\\烧火！/",
+   "side": "R",
+   "file": "plates/v3_text/v3c_fire_R.png",
+   "size": [
+    366,
+    101
+   ]
+  },
+  {
+   "call": "\\鱼灾！/",
+   "side": "L",
+   "file": "plates/v3_text/v3c_fishflood_L.png",
+   "size": [
+    366,
+    104
+   ]
+  },
+  {
+   "call": "\\鱼灾！/",
+   "side": "R",
+   "file": "plates/v3_text/v3c_fishflood_R.png",
+   "size": [
+    366,
+    102
+   ]
+  }
+ ]
+}

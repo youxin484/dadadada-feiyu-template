@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Outputs & temporary renders
+out/
+scratch_*/
+backups/
+*.mov
+*.mp4
+*.wav
+*.mp3
+*.aep
+* 日志/
+ae_project/build_log*.txt
+
+# Large regenerated TV screen overlays
+plates/tv_screen/tv_screen_*.mov
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/

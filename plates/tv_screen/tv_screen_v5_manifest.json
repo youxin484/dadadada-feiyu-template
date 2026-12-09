@@ -1,0 +1,245 @@
+{
+  "version": "v5-phase5a",
+  "description": "old room TV CRT insets: per-frame letterbox-free crop of source/not_a_sin_multi.mp4, 38% saturation cool grey-blue grade, per-frame grain, scanlines, vignette, frame-exact tube collapse power-off, then pure black switched-off glass.",
+  "fps": 24,
+  "size": [
+    1920,
+    1080
+  ],
+  "stage": "5A (movies only, layout v5 = Phase 5B)",
+  "layout_note": "Phase 5B: point TV[b1].start=977 / TV[b2].start=3026 at these movies (zero frame offset).",
+  "b1": {
+    "movie": "plates/tv_screen/tv_screen_b1_v5.mov",
+    "mask": "plates/tv_screen/tv_mask_b1.png",
+    "size": [
+      422,
+      350
+    ],
+    "glass_bbox": [
+      1409,
+      498,
+      1831,
+      848
+    ],
+    "start_frame": 977,
+    "frames": 447,
+    "segment_frames": [
+      977,
+      1423
+    ],
+    "fps": 24,
+    "codec": "qtrle",
+    "pix_fmt": "argb",
+    "nb_read_frames": 447,
+    "duration_s": 18.625,
+    "size_mb": 142.76,
+    "loop": {
+      "source": "source/not_a_sin_multi.mp4",
+      "source_frames": [
+        222,
+        443
+      ],
+      "loop_frames": 222,
+      "clean_clip": "plates/tv_screen/clip_deepseek_sin.mp4",
+      "crop": {
+        "window": {
+          "y0": 141,
+          "y1": 594,
+          "x0": 0,
+          "x1": 1280
+        },
+        "window_height": 453,
+        "inset_px": 2,
+        "band_height_range": [
+          457,
+          704
+        ],
+        "band_y_range": [
+          8,
+          712
+        ]
+      }
+    },
+    "play_range": [
+      977,
+      1216
+    ],
+    "tv_off_effect_frames": {
+      "1217": [
+        "squash",
+        0.62,
+        1.25,
+        false
+      ],
+      "1218": [
+        "squash",
+        0.26,
+        1.55,
+        true
+      ],
+      "1219": [
+        "line",
+        8,
+        0.9,
+        1.0
+      ],
+      "1220": [
+        "line",
+        3,
+        0.58,
+        0.8
+      ],
+      "1221": [
+        "dot",
+        1.0
+      ],
+      "1222": [
+        "dot",
+        0.35
+      ],
+      "1223": [
+        "dot",
+        0.1
+      ]
+    },
+    "black_glass_frames": [
+      1224,
+      1423
+    ],
+    "verification": {
+      "frames_decoded": 4,
+      "alpha_equals_mask": true,
+      "play_frame_mean": 84.6,
+      "play_top_row_mean": 74.8,
+      "play_bottom_row_mean": 54.3,
+      "black_frame_mean_rgb": [
+        7.33,
+        7.38,
+        10.51
+      ],
+      "black_frame_max": 20.0,
+      "black_frame_std": 2.01
+    }
+  },
+  "b2": {
+    "movie": "plates/tv_screen/tv_screen_b2_v5.mov",
+    "mask": "plates/tv_screen/tv_mask_b2.png",
+    "size": [
+      443,
+      396
+    ],
+    "glass_bbox": [
+      1477,
+      451,
+      1920,
+      847
+    ],
+    "start_frame": 3026,
+    "frames": 450,
+    "segment_frames": [
+      3026,
+      3475
+    ],
+    "fps": 24,
+    "codec": "qtrle",
+    "pix_fmt": "argb",
+    "nb_read_frames": 450,
+    "duration_s": 18.75,
+    "size_mb": 171.48,
+    "loop": {
+      "source": "source/not_a_sin_multi.mp4",
+      "source_frames": [
+        0,
+        221
+      ],
+      "loop_frames": 222,
+      "clean_clip": "plates/tv_screen/clip_claude_sin.mp4",
+      "crop": {
+        "window": {
+          "y0": 139,
+          "y1": 596,
+          "x0": 0,
+          "x1": 1280
+        },
+        "window_height": 457,
+        "inset_px": 2,
+        "band_height_range": [
+          463,
+          704
+        ],
+        "band_y_range": [
+          8,
+          712
+        ]
+      }
+    },
+    "play_range": [
+      3026,
+      3269
+    ],
+    "tv_off_effect_frames": {
+      "3270": [
+        "squash",
+        0.42,
+        1.35,
+        false
+      ],
+      "3271": [
+        "line",
+        6,
+        0.88,
+        1.0
+      ],
+      "3272": [
+        "line",
+        2,
+        0.45,
+        0.7
+      ],
+      "3273": [
+        "dot",
+        0.45
+      ],
+      "3274": [
+        "dot",
+        0.12
+      ]
+    },
+    "black_glass_frames": [
+      3275,
+      3475
+    ],
+    "verification": {
+      "frames_decoded": 4,
+      "alpha_equals_mask": true,
+      "play_frame_mean": 81.5,
+      "play_top_row_mean": 54.9,
+      "play_bottom_row_mean": 71.6,
+      "black_frame_mean_rgb": [
+        7.33,
+        7.38,
+        10.52
+      ],
+      "black_frame_max": 20.0,
+      "black_frame_std": 2.01
+    }
+  },
+  "clips": {
+    "b1": {
+      "file": "plates/tv_screen/clip_deepseek_sin.mp4",
+      "width": 422,
+      "height": 350,
+      "frames": 222,
+      "duration_s": 9.25,
+      "note": "clean cover-fit crop, no CRT grade (reference only)"
+    },
+    "b2": {
+      "file": "plates/tv_screen/clip_claude_sin.mp4",
+      "width": 442,
+      "height": 396,
+      "frames": 222,
+      "duration_s": 9.25,
+      "note": "clean cover-fit crop, no CRT grade (reference only)"
+    }
+  }
+}

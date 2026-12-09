@@ -1,0 +1,68 @@
+{
+  "linear": [
+    [
+      0.95,
+      -59.6617
+    ],
+    [
+      0.79687,
+      -44.2837
+    ],
+    [
+      0.88621,
+      -49.7839
+    ]
+  ],
+  "fit": {
+    "tag": "b2",
+    "method": "per-channel mean/std transfer",
+    "linear": [
+      [
+        0.95,
+        -59.6617
+      ],
+      [
+        0.79687,
+        -44.2837
+      ],
+      [
+        0.88621,
+        -49.7839
+      ]
+    ],
+    "rms": -1.0,
+    "n": 1771200,
+    "bright_mean": [
+      175.4,
+      172.0,
+      178.5
+    ],
+    "bright_std": [
+      46.4,
+      54.4,
+      53.6
+    ],
+    "dark_mean": [
+      107.0,
+      92.8,
+      108.4
+    ],
+    "dark_std": [
+      44.5,
+      43.3,
+      47.5
+    ]
+  },
+  "source": "plates/codex_clean/room_b2_bg.png",
+  "output": "plates/room_b2_bg_dark_v2.png",
+  "plate_mean_bright": [
+    164.8,
+    156.0,
+    162.7
+  ],
+  "plate_mean_dark": [
+    100.3,
+    82.6,
+    97.1
+  ]
+}
